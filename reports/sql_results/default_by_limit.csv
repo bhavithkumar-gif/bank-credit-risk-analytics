@@ -1,0 +1,6 @@
+limit_band,accounts,default_rate_pct,avg_limit
+Q1 lowest,7676,31.8,35205.0
+Q2,4822,25.8,80759.0
+Q3,6123,19.9,146743.0
+Q4,5421,16.9,223368.0
+Q5 highest,5958,13.8,378565.0

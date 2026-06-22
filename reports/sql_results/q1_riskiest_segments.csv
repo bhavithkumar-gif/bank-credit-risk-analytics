@@ -1,0 +1,11 @@
+limit_band,age_band,accounts,default_rate_pct,risk_rank
+Q1 lowest,35-44,1728,33.2,1
+Q1 lowest,45-54,1254,32.5,2
+Q1 lowest,55+,315,32.1,3
+Q1 lowest,25-34,2648,31.3,4
+Q1 lowest,<25,1731,30.5,5
+Q2,45-54,616,28.1,6
+Q2,35-44,1232,27.7,7
+Q2,25-34,2229,25.2,8
+Q5 highest,55+,221,23.5,9
+Q2,<25,566,22.6,10

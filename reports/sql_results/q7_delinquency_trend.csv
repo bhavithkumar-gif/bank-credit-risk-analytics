@@ -1,0 +1,7 @@
+statement_seq,statement_month,delinquent_pct,mom_change
+1,apr,10.26,
+2,may,9.89,-0.37
+3,jun,11.7,1.81
+4,jul,14.04,2.34
+5,aug,14.79,0.75
+6,sep,22.73,7.94
