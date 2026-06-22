@@ -1,0 +1,20 @@
+# data is fetched from the UCI ML Repository, not committed
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# power bi temp
+*.pbix.tmp
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
