@@ -9,6 +9,21 @@ defensible, quantified lending-policy recommendation.
 
 ---
 
+## Dashboard
+
+A 3-page Chief-Risk-Officer dashboard built in Power BI on the real data.
+
+**Page 1 — Portfolio Risk Overview**
+![Portfolio Risk Overview](assets/dashboard_page1.png)
+
+**Page 2 — Segment Deep-Dive**
+![Segment Deep-Dive](assets/dashboard_page2.png)
+
+**Page 3 — Early Warning & Trend**
+![Early Warning & Trend](assets/dashboard_page3.png)
+
+---
+
 ## The business question
 
 The card portfolio's default rate is **22.1%**. Leadership needs to know:
